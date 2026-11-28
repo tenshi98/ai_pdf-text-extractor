@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Extractor de texto de PDF asistido por IA local (DeepSeek).">
+    <title>AI PDF Text Extractor</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <main>
+        <h1>AI PDF Text Extractor</h1>
+        <p class="subtitle">Extrae el texto de un PDF y resúmelo con IA.</p>
+
+        <form id="extract-form">
+            <div class="field">
+                <label for="pdf-file">Archivo PDF</label>
+                <input type="file" id="pdf-file" name="file" accept=".pdf,application/pdf" required>
+            </div>
+            <label class="checkbox">
+                <input type="checkbox" id="ocr" name="ocr" value="true">
+                Aplicar OCR (PDF escaneados)
+            </label>
+            <button type="submit" id="extract-button">Extraer texto</button>
+        </form>
+
+        <section class="section">
+            <h2>Texto extraído</h2>
+            <div class="field">
+                <textarea id="text" name="text" placeholder="El texto extraído aparecerá aquí..."></textarea>
+            </div>
+            <button type="button" id="summarize-button">Resumir con IA</button>
+        </section>
+
+        <h2>Resultado</h2>
+        <pre id="output">El resultado aparecerá aquí...</pre>
+    </main>
+
+    <script src="/static/script.js" defer></script>
+</body>
+</html>
